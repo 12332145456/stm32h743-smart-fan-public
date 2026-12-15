@@ -1,0 +1,17 @@
+Debug/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+*.hex
+*.bin
+*.elf
+*.out
+*.o
+*.obj
+*.map
+*.lst
+*.log
+*.tmp
+*.bak
+*.uvguix.*
+*.uvoptx
+智能风扇控制系统_H743VIT6/Docs/
